@@ -1,0 +1,1 @@
+Smart Mind Tutors — Phase 2 front end. This is the static website directory, including illustrative photographs and the enhanced inquiry form. By default the form does not send or store anything. Refer to the package root README for backend setup, deployment and tests. Do not paste secrets into config.js. 
